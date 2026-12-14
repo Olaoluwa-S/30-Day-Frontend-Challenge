@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width" initial-scale="1.0">
+        <title>Day-04 | Images, Audio and Video</title>
+    </head>
+    <body>
+        <h1>My Media Page</h1>
+        <p>This page shows a photo, an audio file, a video file, and a YouTube video.</p>
+
+        <!-- IMAGE SECTION-->
+        <h2>1. My Image</h2>
+
+        <figure>
+            <a href="images/oceanscape.png">
+                <img src="images/oceanscape.png" width="400" height="300" alt="Dark storm clouds over deep blue ocean waves">
+            </a>
+            <figcaption>Dark storm clouds gathering over deep blue ocean waves.</figcaption>
+        </figure>
+
+        <h2>2. My Audio</h2>
+        <audio controls>
+            <source src="media/calm-carefree.mp3" type="audio/mpeg">
+            <source src="media/calm-carefree.ogg" type="audio/ogg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <h2>3. My Video</h2>
+        <video width="400" height="300" controls>
+            <source src="media/medium.mp4" type="video/mp4">
+            <source src="media/medium.ogg" type="video/ogg">
+            Your browser does not support the Video tag.
+        </video>
+
+        <h2>4. YouTube Video</h2>
+        <iframe width="400" height="300" src="https://www.youtube.com/embed/AgpWX18dby4" title="BBC Earth Oceanscapes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</html>
