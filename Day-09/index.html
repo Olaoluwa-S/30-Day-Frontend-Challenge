@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal CV website of Babatunde Olaoluwa, Computer Science graduate and frontend developer in training.">
   <title>My CV - Home</title>
   <link rel="icon" href="images/favicon.jpg">
 </head>
-<body>
-    
+<body id="top">
     <nav>
         <a href="index.html">Home</a> |
         <a href="pages/education.html">Education</a> |
@@ -16,9 +16,11 @@
 
     <br><br>
     <header>
-        <img src="images/profile.JPG" width="180" height="210" alt="My profile photo">
-        <h1>Babatunde Olaoluwa</h1>
-        <p><strong>Frontend Developer in Training</strong></p>
+        <figure>
+            <img src="images/profile.JPG" width="180" height="210" alt="My profile photo">
+            <figcaption>Babatunde Olaoluwa</figcaption>
+            <p><strong>Frontend Developer in Training</strong></p>
+        </figure>
     </header>
 
     <main>
@@ -35,15 +37,27 @@
         <section>
             <h2>Skills</h2>
             <ul>
-                <li>HTML5</li>
+                <li>HTML5
+                    <ul>
+                        <li>Semantic HTML</li>
+                        <li>Forms and Tables</li>
+                    </ul>
+                </li>              
                 <li>Database Management</li>
-                <li>Semantic HTML</li>
-                <li>Forms and Tables</li>
                 <li>Digital Documentation &amp; Filing Systems</li>
                 <li>Administrative Support</li>
                 <li>Research &amp; Information Analysis</li>
                 <li>Data Entry &amp; Processing</li>
             </ul>
+        </section>
+        <section>
+            <h2>My Goals</h2>
+            <ol>
+                <li>Master HTML</li>
+                <li>Learn CSS</li>
+                <li>Learn Javascript</li>
+                <li>Build real websites for clients</li>
+            </ol>
         </section>
     </main>
     
@@ -64,6 +78,7 @@
     
     <footer>
         <p>&copy; 2026 Babatunde Olaoluwa. All rights reserved.</p>
+        <p><a href="#top">Back to top</a></p>
     </footer>
 </body>
 </html>
