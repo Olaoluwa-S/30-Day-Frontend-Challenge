@@ -1,0 +1,45 @@
+body{
+  background-color: #f4f7fb;
+}
+
+h1, h2, h3{
+  color: #333333;
+}
+
+nav a{
+  text-decoration: none;
+  color: #0b2a6b;
+  font-weight: bold;
+}
+
+.card{
+  background-color: white;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+#main-title{
+  text-transform: uppercase;
+}
+
+header{
+  text-align: center;
+}
+
+nav{
+  text-align: center;
+  padding: 10px;
+}
+
+header img{
+  border-radius: 12px;
+}
+
+nav a:hover{
+  color: #ff6600;
+}
+
+footer{
+  text-align: center;
+  padding: 16px;
+}
