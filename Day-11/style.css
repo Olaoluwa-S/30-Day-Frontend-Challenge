@@ -1,0 +1,23 @@
+body{
+  color: #333333;
+  font-family: Arial, sans-serif;
+  border: 3px solid black;
+  padding: 20px;
+}
+
+h1{ color: blue; }
+.heading { color: green; }
+.heading { color: teal; }
+#title { color: red; }
+
+.box {
+  padding: 20px;
+}
+
+/* Specificity scores (inline, ID, class, element)
+   body     = 0,0,0,1
+   h1       = 0,0,0,1
+   .heading = 0,0,1,0
+   .box     = 0,0,1,0
+   #title   = 0,1,0,0
+*/
