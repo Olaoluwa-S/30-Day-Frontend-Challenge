@@ -1,0 +1,41 @@
+body{
+  margin: 0;
+  padding: 20px;
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar ul{
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.services{
+  display: flex;
+  gap: 15px;
+  margin-top: 100px;
+}
+
+.service-card{
+  flex: 1;
+  text-align: center;
+  padding: 50px 10px;
+  border-radius: 10px;
+}
+
+.card1{
+  background: red;
+}
+
+.card2{
+  background: goldenrod;
+}
+
+.card3{
+  background: blueviolet;
+}
