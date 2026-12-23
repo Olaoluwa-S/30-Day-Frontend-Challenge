@@ -1,0 +1,57 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  font-size: 1rem;
+}
+
+h1{
+  font-size: 1.75rem;
+  text-align: center;
+}
+
+/* Phone first: 1 column */
+.gallery{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.gallery img{
+  width: 100%;
+  max-width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery .featured{
+  grid-column: span 1;
+}
+
+/* Tablet and up: 2 columns */
+@media (min-width: 768px){
+  .gallery{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery .featured{
+    grid-column: span 2;
+  }
+}
+
+/* Desktop: 3 columns, wider page */
+@media (min-width: 1024px){
+  body{
+    font-size: 1.125rem;
+    max-width: 1200px;
+    margin: 20px auto;
+  }
+
+  h1{
+    font-size: 2.25rem;
+  }
+
+  .gallery{
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
