@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Day 25 | Events and Form Handling</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        
+        <h1>Javascript Events & Form Handling</h1>
+        
+        <section>
+            <h2>Click Counter</h2>
+            <p id="display">0</p>
+            <button id="addBtn">Add</button>
+            <button id="subtractBtn">Subtract</button>
+            <button id="resetBtn">Reset</button>
+        </section>
+
+        <section>
+            <h2>Live Preview</h2>
+            <label for="namePreviewInput">Type your name:</label><br>
+            <input type="text" id="namePreviewInput" placeholder="Olaoluwa">
+            <p id="preview">Hello, Olaoluwa!</p>
+        </section>
+
+        <section>
+            <h2>Sign Up Form</h2>
+            <form id="signupForm">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+                <label for="email">Email:</label><br>
+
+                <input type="text" id="email" name="email" placeholder="Enter your email"><br><br>
+                
+                <button type="submit">Sign Up</button>
+            </form>
+            <p id="message"></p>
+        </section>
+        
+        <script src="js/script.js"></script>
+    </body>
+    </html>
