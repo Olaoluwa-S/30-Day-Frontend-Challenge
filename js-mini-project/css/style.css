@@ -1,0 +1,152 @@
+/* Basic page setup */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6fb;
+  margin: 0;
+  padding: 20px;
+  color: #222222;
+}
+
+/* Main white card */
+.app {
+  max-width: 520px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.app > p {
+  text-align: center;
+  color: #555555;
+}
+
+/* Form layout */
+#task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Error and success messages */
+#message {
+  min-height: 24px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#message.error {
+  color: #dc2626;
+}
+
+#message.success {
+  color: #16a34a;
+}
+
+#task-count {
+  font-weight: bold;
+  text-align: center;
+  color: #222222;
+}
+
+/* Task list */
+#task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#task-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background-color: #eef2ff;
+  border-radius: 8px;
+}
+
+#task-list span {
+  flex: 1;
+  word-break: break-word;
+}
+
+/* Completed task */
+#task-list li.done span {
+  text-decoration: line-through;
+  color: #777777;
+}
+
+/* Small Done and Delete buttons */
+button.done-btn {
+  background-color: #16a34a;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+button.done-btn:hover {
+  background-color: #15803d;
+}
+
+button.delete-btn {
+  background-color: #dc2626;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+button.delete-btn:hover {
+  background-color: #b91c1c;
+}
+
+/* Phone layout */
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  .app {
+    margin: 10px auto;
+    padding: 18px;
+  }
+
+  #task-list li {
+    flex-wrap: wrap;
+  }
+}
